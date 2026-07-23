@@ -127,7 +127,7 @@ This app is deployed on **Render** (free tier).
 
 ## 👨‍💻 Author
 
-**Sreenidhi** — [GitHub](https://github.com/sreenidhi-06)
+**Koushik** — [GitHub](https://github.com/koushik657/hyderabad-yatra)
 
 ---
 
